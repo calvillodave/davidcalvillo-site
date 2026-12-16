@@ -369,6 +369,26 @@ main { max-width: 1080px; margin: 0 auto; padding: 0 clamp(16px, 4vw, 40px); }
 .about-copy h2 + p { margin-top: 18px; }
 .about-note { color: var(--note-color); font-style: italic; }
 
+/* ============ Studio ============ */
+.studio { padding-top: 0; }
+.gear-grid {
+  list-style: none; margin: 0; padding: 0;
+  display: grid; gap: 14px;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
+}
+.gear { padding: 22px; }
+.gear-icon {
+  display: grid; place-items: center; width: 48px; height: 48px; margin-bottom: 14px;
+  border-radius: 14px; color: var(--berry); background: rgba(255, 96, 136, 0.14);
+}
+.gear-icon svg { width: 26px; height: 26px; fill: currentColor; }
+.gear-kind {
+  margin: 0 0 4px; font-size: 0.72rem; font-weight: 600;
+  letter-spacing: 0.12em; text-transform: uppercase; color: var(--sage);
+}
+.gear h3 { font-size: 1.15rem; font-weight: 700; color: var(--ink); }
+.gear h3 + p { margin: 8px 0 0; font-size: 0.92rem; color: var(--ink-soft); }
+
 /* ============ Contact ============ */
 /* A bold pink card to end on */
 .contact {
