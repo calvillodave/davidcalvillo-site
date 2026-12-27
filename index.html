@@ -4,6 +4,18 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>David Calvillo | Voice Actor</title>
+  <script>
+    // Always open at the top: on a visit or refresh, ignore a leftover "#services" style
+    // address and the browser's remembered scroll position. Menu links and the back button
+    // work as usual while the page is open ("auto").
+    (function () {
+      function remember(mode) { history.scrollRestoration = mode; }
+      if (location.hash) history.replaceState(null, '', location.pathname + location.search);
+      remember('manual');
+      window.addEventListener('pageshow', function () { setTimeout(remember, 0, 'auto'); });
+      window.addEventListener('pagehide', function () { remember('manual'); });
+    })();
+  </script>
   <meta name="description" content="David Calvillo is a voice actor in Austin, TX for animation, narration and commercials, in English and Spanish. Tender with a temper.">
   <meta name="theme-color" content="#F7F5F2">
   <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32.png">
