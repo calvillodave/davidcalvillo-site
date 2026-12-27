@@ -19,7 +19,7 @@
    Files listed in `.gitignore` (old versions and the color preview) stay on your computer.
 3. In the repository, go to **Settings → Pages**. Under **Build and deployment**, choose
    **Deploy from a branch**, branch `main`, folder `/ (root)`, and save.
-4. Still in **Settings → Pages**, enter `davidcalvillo.com` under **Custom domain** and save (the `CNAME` file already has it).
+4. Still in **Settings → Pages**, enter `davidcalvillovo.com` under **Custom domain** and save (the `CNAME` file already has it).
    Once the check passes, tick **Enforce HTTPS**.
 5. At your domain provider, add the DNS records GitHub shows you
    (A records for the bare domain and a CNAME record for `www`). DNS can take up to a day to update.
@@ -35,7 +35,7 @@
    Copy the token somewhere safe, like your password manager. GitHub only shows it once.
 
 **Every time**
-1. Go to `davidcalvillo.com/admin` and choose **Sign In Using Access Token**. Paste your token (the browser remembers it).
+1. Go to `davidcalvillovo.com/admin` and choose **Sign In Using Access Token**. Paste your token (the browser remembers it).
 2. Open **Website → Voice samples**:
    - **Add a sample:** click **Add Sample**, type a title, pick a category, and upload the audio file.
    - **Reorder:** drag samples up or down. The order in the editor is the order on the site.
