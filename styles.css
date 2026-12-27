@@ -163,12 +163,14 @@ main { max-width: 1080px; margin: 0 auto; padding: 0 clamp(16px, 4vw, 40px); }
 .section-head p { margin: 0; color: var(--ink-soft); }
 
 /* ============ Hero ============ */
-.hero { display: flex; align-items: center; gap: clamp(14px, 2.5vw, 28px); padding: clamp(16px, 2.4vw, 26px) 0; }
-.hero-title { flex: 1; min-width: 0; }
-.hero .btn { flex: none; }
+.hero { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: 0 clamp(14px, 2.5vw, 28px); padding: clamp(16px, 2.4vw, 26px) 0; }
+.logo-hero { grid-row: 1 / 3; }
+.hero-title { align-self: end; }
+.hero .lede { grid-column: 2 / -1; grid-row: 2; align-self: start; }
+.hero .btn { grid-column: 3; grid-row: 1; }
 .eyebrow { margin: 8px 0 0; font-weight: 600; font-size: 0.78rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--sage); }
 .hero h1 { font-size: clamp(2.1rem, 5.6vw, 3.7rem); font-weight: 700; color: var(--ink); }
-.tagline { margin: 4px 0 0; font: 700 clamp(1.6rem, 4.2vw, 2.7rem)/1.1 var(--font-head); letter-spacing: -0.01em; color: var(--ink); }
+.tagline { margin: 4px 0 0; font: 700 clamp(1.85rem, 4.9vw, 3.2rem)/1.1 var(--font-head); letter-spacing: -0.01em; color: var(--ink); }
 .tagline .accent {
   display: inline-block; /* keeps "with a temper." together when it wraps */
   color: var(--berry);
@@ -176,10 +178,12 @@ main { max-width: 1080px; margin: 0 auto; padding: 0 clamp(16px, 4vw, 40px); }
   -webkit-background-clip: text; background-clip: text;
   -webkit-text-fill-color: transparent;
 }
-.lede { margin: 6px 0 0; font-size: 1rem; color: var(--ink-soft); }
+.lede { margin: 8px 0 0; font-size: 1rem; line-height: 1.5; color: var(--ink-soft); }
 @media (max-width: 759px) {
   .hero .btn { display: none; } /* Contact is already in the menu */
-  .hero .lede { font-size: 0.92rem; line-height: 1.4; }
+  .logo-hero { grid-row: 1; }
+  .hero-title { align-self: center; }
+  .hero .lede { grid-column: 1 / -1; font-size: 0.92rem; line-height: 1.45; }
 }
 
 /* ============ Buttons ============ */
@@ -325,14 +329,13 @@ main { max-width: 1080px; margin: 0 auto; padding: 0 clamp(16px, 4vw, 40px); }
 .services { padding-bottom: 0; }
 .service-grid {
   list-style: none; margin: 0; padding: 0;
-  display: grid; gap: 14px;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
+  display: grid; gap: 28px clamp(20px, 3vw, 36px);
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 210px), 1fr));
 }
-.service { padding: 22px; }
-.service h3 { font-size: 1.15rem; font-weight: 700; color: var(--berry); }
+.service h3 { font-size: 1.2rem; font-weight: 700; color: var(--berry); padding-bottom: 10px; border-bottom: 2px solid rgba(74, 117, 112, 0.18); }
 .service ul { list-style: none; margin: 12px 0 0; padding: 0; display: grid; gap: 6px; }
 .service li { line-height: 1.4; }
-.services-more { margin: 20px 0 0; text-align: center; color: var(--ink-soft); }
+.services-more { margin: 32px 0 0; text-align: center; color: var(--ink-soft); }
 .services-more a { font-weight: 600; }
 
 /* ============ Past work ============ */
