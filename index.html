@@ -13,7 +13,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=8">
+  <link rel="stylesheet" href="styles.css?v=9">
 </head>
 <body>
   <div class="glow glow-pink" aria-hidden="true"></div>
@@ -37,16 +37,14 @@
   <main id="top">
     <!-- HERO (kept short so the samples show as soon as the page opens) -->
     <section class="hero">
-      <span class="logo logo-hero" role="img" aria-label="Hummingbird logo whose wings turn into a heartbeat line"></span>
+      <div class="hero-photo">
+        <img src="images/headshot-cutout.webp" width="640" height="640" alt="David Calvillo smiling and looking up, wearing glasses and a light gray t-shirt" onerror="this.closest('.hero-photo').classList.add('no-photo')">
+        <span class="logo logo-photo" aria-hidden="true"></span>
+      </div>
       <div class="hero-title">
         <h1>David Calvillo</h1>
         <p class="tagline">Tender <span class="accent">with a temper.</span></p>
         <p class="eyebrow">Bilingual voice actor · <span data-site="location">Austin, TX</span></p>
-      </div>
-      <div class="lede">
-        <p>Some stories need a soft place to land. Others need a feisty voice to get the message across. David brings both.</p>
-        <p>He learned to listen in healthcare and spiritual care, sitting with people through their hardest moments. His own hardest moment, being honest about who he really is, taught him to speak up.</p>
-        <p>Like the hummingbird in his logo, he's gentle, fierce, and impossible to ignore.</p>
       </div>
       <a class="btn btn-primary" href="#contact">Book a session</a>
     </section>
@@ -130,16 +128,12 @@
 
     <!-- ABOUT -->
     <section id="about" class="section about">
-      <div class="about-photo">
-        <img src="images/headshot-cutout.png" alt="David Calvillo smiling and looking up, wearing glasses and a light gray t-shirt" onerror="this.closest('.about-photo').classList.add('no-photo')">
-        <span class="logo logo-photo" aria-hidden="true"></span>
-      </div>
+      <span class="logo logo-about" role="img" aria-label="Hummingbird logo whose wings turn into a heartbeat line"></span>
       <div class="about-copy">
-        <h2>Hi, I'm David.</h2>
-        <p>I'm a voice actor in Austin, Texas, and I sound like the friend who gets it, because that's who I've always been.</p>
-        <p>Before the booth, I earned my bachelor's in counseling and worked in healthcare and spiritual care, mostly sitting with people through the hard stuff. That taught me how to really listen, and it's what I bring to every read.</p>
-        <p>I voice commercials, narration, and animation in English and Spanish. I'm proudly gay, a lifelong Pokémon fan, and I will watch <em>Frieren</em> when I need a good cry.</p>
-        <p class="about-note">The hummingbird in my logo is my favorite creature: tiny, fearless and always in motion. In my logo, its wings turn into a heartbeat, so it's basically me in one drawing.</p>
+        <h2>About David</h2>
+        <p>Some stories need a soft place to land. Others need a feisty voice to get the message across. David brings both.</p>
+        <p>He learned to listen in healthcare and spiritual care, sitting with people through their hardest moments. His own hardest moment, being honest about who he really is, taught him to speak up.</p>
+        <p>Like the hummingbird in his logo, he's gentle, fierce, and impossible to ignore.</p>
       </div>
     </section>
 
@@ -207,6 +201,6 @@
     <ul class="social-links social-links-icons" id="footer-social-links"></ul>
   </footer>
 
-  <script src="player.js?v=8"></script>
+  <script src="player.js?v=9"></script>
 </body>
 </html>
