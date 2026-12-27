@@ -105,6 +105,6 @@ collections:
               - label: Platform
                 name: name
                 widget: select
-                options: [Instagram, TikTok, YouTube, X, LinkedIn, Threads, Bluesky, Website]
+                options: [Instagram, Facebook, TikTok, YouTube, X, LinkedIn, Threads, Bluesky, Website]
               - { label: Handle, name: handle, widget: string, hint: "e.g. @imdavidcalvillo" }
               - { label: Link, name: url, widget: string, hint: "The full address, starting with https://" }

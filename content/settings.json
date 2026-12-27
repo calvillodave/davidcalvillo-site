@@ -1,11 +1,26 @@
 {
-  "email": "me@davidcalvillo.com",
+  "email": "david@davidcalvillo.com",
   "location": "Austin, TX",
   "socials": [
     {
       "name": "Instagram",
       "handle": "@imdavidcalvillo",
       "url": "https://www.instagram.com/imdavidcalvillo/"
+    },
+    {
+      "name": "Facebook",
+      "handle": "@imdavidcalvillo",
+      "url": "https://www.facebook.com/imdavidcalvillo"
+    },
+    {
+      "name": "Threads",
+      "handle": "@imdavidcalvillo",
+      "url": "https://www.threads.net/@imdavidcalvillo"
+    },
+    {
+      "name": "YouTube",
+      "handle": "@imdavidcalvillo",
+      "url": "https://www.youtube.com/@imdavidcalvillo"
     },
     {
       "name": "Website",
