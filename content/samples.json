@@ -30,6 +30,11 @@
       "title": "The Trickster",
       "category": "Video Games",
       "file": "/samples/Samples/David_Calvillo_Trickster.mp3"
+    },
+    {
+      "title": "Anime Hero",
+      "category": "Animation",
+      "file": "/samples/Samples/David_Calvillo_Anime_Hero.mp3"
     }
   ]
 }
